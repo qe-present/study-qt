@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/qt/qml/start/">
-    <file alias="Main.qml">F:/code/Qt/study-qt/01-start/Main.qml</file>
-  </qresource>
-</RCC>
-

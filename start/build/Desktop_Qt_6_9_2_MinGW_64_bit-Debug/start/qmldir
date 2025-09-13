@@ -1,0 +1,6 @@
+module start
+typeinfo appstart.qmltypes
+prefer :/qt/qml/start/
+Main 1.0 Main.qml
+depends QtQuick
+

@@ -17,6 +17,8 @@ qt_add_qml_module(apprectangle
     VERSION 1.0
     QML_FILES
         Main.qml
+        QML_FILES IRect.qml
+        QML_FILES ProgressBar.qml
 )
 
 set_target_properties(apprectangle PROPERTIES
